@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilbert Koop Praktijk Fysio- en Manuele therapie</title>
+    <style>
+        /* Base Styles matching a clean, clinical look */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #fff;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .header-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            color: #005a8c;
+            margin: 0 0 10px 0;
+            font-size: 24px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            background-color: #005a8c;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Content Area */
+        .main-content {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+            min-height: 400px;
+        }
+
+        /* Hide all pages by default, JavaScript will show the active one */
+        .page {
+            display: none;
+        }
+
+        .active-page {
+            display: block;
+        }
+
+        /* Images */
+        .practice-image {
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: #666;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>Wilbert Koop Praktijk Fysio- en Manuele therapie</h1>
+            <nav>
+                <ul>
+                    <li><a onclick="showPage('home')">Home</a></li>
+                    <li><a onclick="showPage('over-ons')">Over Ons</a></li>
+                    <li><a onclick="showPage('fysiotherapie')">Fysiotherapie</a></li>
+                    <li><a onclick="showPage('sporttherapie')">Sporttherapie</a></li>
+                    <li><a onclick="showPage('radiodiagnostiek')">Radiodiagnostiek</a></li>
+                    <li><a onclick="showPage('manuele-therapie')">Manuele therapie</a></li>
+                    <li><a onclick="showPage('tarieven')">Tarieven</a></li>
+                    <li><a onclick="showPage('contact')">Contact</a></li>
+                    <li><a onclick="showPage('afspraak-maken')">Afspraak maken</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-content">
+        
+        <div id="home" class="page active-page">
+            <h2>Welkom op onze website</h2>
+            <p>Beste Cliënten,</p>
+            <p>Welkom op onze website! Bekijk onze mogelijkheden of neem contact op voor meer informatie.</p>
+            <p>Met vriendelijke groet,<br>Wilbert Koop</p>
+            
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Ingang van de praktijk" class="practice-image">
+        </div>
+
+        <div id="over-ons" class="page">
+            <h2>Over Ons</h2>
+            <p>[Kopieer en plak hier de tekst van de oude 'Over Ons' pagina]</p>
+        </div>
+
+        <div id="fysiotherapie" class="page">
+            <h2>Fysiotherapie</h2>
+            <p>[Kopieer en plak hier de tekst van de oude 'Fysiotherapie' pagina]</p>
+        </div>
+
+        <div id="sporttherapie" class="page">
+            <h2>Sporttherapie</h2>
+            <p>[Kopieer en plak hier de tekst van de oude 'Sporttherapie' pagina]</p>
+        </div>
+
+        <div id="radiodiagnostiek" class="page">
+            <h2>Radiodiagnostiek</h2>
+            <p>[Kopieer en plak hier de tekst van de oude 'Radiodiagnostiek' pagina]</p>
+        </div>
+
+        <div id="manuele-therapie" class="page">
+            <h2>Manuele therapie</h2>
+            <p>[Kopieer en plak hier de tekst van de oude 'Manuele therapie' pagina]</p>
+        </div>
+
+        <div id="tarieven" class="page">
+            <h2>Tarieven</h2>
+            <p>[Kopieer en plak hier de tekst van de oude 'Tarieven' pagina]</p>
+        </div>
+
+        <div id="contact" class="page">
+            <h2>Contact</h2>
+            <p>[Kopieer en plak hier de contactgegevens]</p>
+        </div>
+
+        <div id="afspraak-maken" class="page">
+            <h2>Afspraak maken</h2>
+            <p>[Kopieer en plak hier de informatie voor het maken van een afspraak]</p>
+        </div>
+
+    </div>
+
+    <footer>
+        2011 - 2026 &copy; ontworpen en gerealiseerd door WicK-IT.
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            // Find all elements with the class 'page' and hide them
+            var pages = document.querySelectorAll('.page');
+            pages.forEach(function(page) {
+                page.classList.remove('active-page');
+            });
+
+            // Show the page that was clicked
+            document.getElementById(pageId).classList.add('active-page');
+        }
+    </script>
+
+</body>
+</html>
