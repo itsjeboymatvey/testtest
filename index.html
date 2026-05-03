@@ -1,0 +1,310 @@
+ <!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilbert Koop Praktijk | Fysio- en Manuele Therapie</title>
+    <style>
+        /* Base Styles */
+        :root {
+            --primary-color: #005f73;
+            --secondary-color: #0a9396;
+            --accent-color: #94d2bd;
+            --text-dark: #333;
+            --text-light: #f4f4f9;
+            --bg-light: #ffffff;
+            --bg-gray: #f8f9fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Navigation */
+        header {
+            background-color: var(--bg-light);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        .btn-appoint {
+            background-color: var(--primary-color);
+            color: white !important;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn-appoint:hover {
+            background-color: var(--secondary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 95, 115, 0.8), rgba(10, 147, 150, 0.8)), url('https://images.unsplash.com/photo-1576091160550-2173ff9e5ee5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 20px;
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .btn-main {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: transform 0.3s, background 0.3s;
+            display: inline-block;
+        }
+
+        .btn-main:hover {
+            transform: translateY(-3px);
+            background-color: #fff;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 5%;
+            background-color: var(--bg-gray);
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 3rem;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card h3 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /* About Section */
+        .about {
+            padding: 5rem 5%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-img {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .about-img img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 5rem 5%;
+            text-align: center;
+        }
+
+        .contact-container {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .contact p {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #003d4c;
+            color: #ccc;
+            text-align: center;
+            padding: 1.5rem 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; /* In a real project, add a hamburger menu here */
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Wilbert Koop</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#over-ons">Over Ons</a></li>
+                <li><a href="#diensten">Diensten</a></li>
+                <li><a href="#tarieven">Tarieven</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="btn-appoint">Afspraak Maken</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div>
+            <h1>Praktijk voor Fysio- en Manuele therapie</h1>
+            <p>Welkom bij Wilbert Koop. Bekijk onze mogelijkheden of neem direct contact op voor professionele begeleiding en herstel.</p>
+            <a href="#contact" class="btn-main">Maak een Afspraak</a>
+        </div>
+    </section>
+
+    <section id="diensten" class="services">
+        <h2 class="section-title">Onze Specialisaties</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Fysiotherapie</h3>
+                <p>Behandeling en begeleiding bij klachten aan spieren, banden, gewrichten en zenuwen voor een optimaal herstel.</p>
+            </div>
+            <div class="service-card">
+                <h3>Manuele Therapie</h3>
+                <p>Gespecialiseerde technieken gericht op het beter laten functioneren van de gewrichten en het verbeteren van houding en beweging.</p>
+            </div>
+            <div class="service-card">
+                <h3>Sporttherapie</h3>
+                <p>Begeleiding op maat voor sporters. Van blessurepreventie tot revalidatie na sportletsel, zodat u snel weer in beweging bent.</p>
+            </div>
+            <div class="service-card">
+                <h3>Radiodiagnostiek</h3>
+                <p>Aanvullende diagnostiek om de bron van uw fysieke klachten nog beter en gerichter in kaart te kunnen brengen.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="over-ons" class="about">
+        <div class="about-text">
+            <h2 class="section-title" style="margin-bottom: 1.5rem; text-align: left;">Over Wilbert Koop</h2>
+            <p>Beste Cliënten, welkom in onze praktijk. Wij streven ernaar u de best mogelijke zorg te bieden voor uw lichamelijke klachten. Door de jaren heen hebben we een brede expertise opgebouwd op het gebied van fysiotherapie, manuele therapie en sportrevalidatie.</p>
+            <br>
+            <p>Elk lichaam is anders en elke klacht vereist een specifieke aanpak. Wij nemen de tijd om samen met u naar de kern van het probleem te zoeken en een persoonlijk behandelplan op te stellen.</p>
+        </div>
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Praktijk Wilbert Koop">
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2>Neem Contact Op</h2>
+            <br>
+            <p>Klaar om de eerste stap te zetten naar een pijnvrij leven? Neem vandaag nog contact met ons op om een afspraak in te plannen of voor vragen over onze tarieven en vergoedingen.</p>
+            <br>
+            <p><strong>Telefoon:</strong> [Vul telefoonnummer in]</p>
+            <p><strong>E-mail:</strong> [Vul e-mailadres in]</p>
+            <p><strong>Adres:</strong> [Vul adres in]</p>
+            <br>
+            <a href="mailto:info@wilbertkooptherapie.nl" class="btn-main" style="background-color: white; color: var(--primary-color);">Stuur een E-mail</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2011 - 2026 Praktijk Wilbert Koop. Alle rechten voorbehouden.</p>
+    </footer>
+
+</body>
+</html>
